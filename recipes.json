@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "dish": "$5 Skillet Al Pastor Tacos (Charred Pork and Pineapple, No Trompo Needed)",
+    "format": "$5 vs $50",
+    "theme": "Taco Week",
+    "hook": "SKILLET AL PASTOR TACOS",
+    "cost": "$4.69",
+    "servings": 2,
+    "minutes": 18,
+    "caption": "Pork shoulder, canned pineapple and corn tortillas became charred skillet al pastor tacos, $2.35 a serving.\nSix tacos, one cast iron skillet, 18 minutes, $4.69 total. No trompo needed.\nThe trick: lay the pork flat and don't touch it.\n\nIngredients: 250 g pork shoulder (3 mm strips), 2 tsp chili powder, 1 tsp smoked paprika, 1/2 tsp cumin, 1/2 tsp garlic powder, 1/2 tsp oregano, 1/2 tsp salt, 1 tbsp white vinegar, 1/3 can pineapple tidbits + 2 tbsp juice, 1 tbsp canola oil, 6 small corn tortillas, 1/4 small white onion, 1/4 bunch cilantro, 1/2 lime",
+    "hashtags": [
+      "alpastor",
+      "tacosalpastor",
+      "tacos",
+      "streettacos",
+      "budgetmeals",
+      "cheapeats",
+      "copycatrecipe",
+      "castironcooking",
+      "easydinner",
+      "mexicanfood"
+    ],
+    "ingredients": [
+      "250 g boneless pork shoulder (blade steak), sliced into thin 3 mm strips",
+      "2 tsp chili powder",
+      "1 tsp smoked paprika",
+      "1/2 tsp ground cumin",
+      "1/2 tsp garlic powder",
+      "1/2 tsp dried oregano",
+      "1/2 tsp salt",
+      "1 tbsp white vinegar",
+      "1/3 of a 398 mL can pineapple tidbits in juice (about 1/2 cup fruit plus 2 tbsp juice), drained with juice reserved",
+      "1 tbsp canola oil, divided",
+      "6 small corn tortillas (about 15 cm)",
+      "1/4 small white onion, finely diced (about 50 g)",
+      "1/4 bunch cilantro, chopped",
+      "1/2 lime, cut into wedges"
+    ],
+    "steps": [
+      "Slice the pork shoulder into thin 3 mm strips. In a bowl, toss the pork with the chili powder, smoked paprika, cumin, garlic powder, oregano, salt, vinegar and 2 tbsp of the reserved pineapple juice. Let it sit 5 minutes while you dice the onion, chop the cilantro and cut the lime. Wash your hands and the board after handling raw pork.",
+      "Heat a large cast-iron or heavy skillet over medium-high for 2 minutes. Add 1/2 tbsp oil and the drained pineapple pieces. Cook 2-3 minutes, stirring once, until browned at the edges. Move them to a plate.",
+      "Add the remaining 1/2 tbsp oil. Lay the pork in a single layer, working in two batches if the pan is crowded. Leave it untouched 2-3 minutes until charred underneath, then flip and cook 2 more minutes, until no pink remains and the thickest piece reads 71°C (160°F).",
+      "Pile the pork on a board and roughly chop it so you get shaggy, crispy-edged bits like meat shaved off the spit. Return the pork and pineapple to the pan off the heat and toss to coat in the browned juices.",
+      "Wipe the pan, set it back on medium-high and warm the tortillas 20-30 seconds per side until soft and lightly spotted. Stack them in a clean towel to keep warm.",
+      "Build 6 tacos: pork and pineapple in each tortilla, then the onion and cilantro, and squeeze lime over the top. Serve right away, 3 tacos per person."
+    ],
+    "images": [
+      "recipes/2026-12-01/1.jpg",
+      "recipes/2026-12-01/2.jpg",
+      "recipes/2026-12-01/3.jpg",
+      "recipes/2026-12-01/4.jpg",
+      "recipes/2026-12-01/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/dtCebRNrio8",
+    "gear": [
+      {
+        "key": "skillet_cast_iron",
+        "name": "Lodge cast iron skillet",
+        "url": "https://www.amazon.ca/dp/B00008GKDG?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-01T18:06:31-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-11-30",
     "date": "2026-11-30",
     "dish": "Taco Bell-Style Saucy Seasoned Beef Tacos (No More Grey, Watery Taco Meat)",
@@ -168,7 +258,9 @@
       }
     ],
     "published_at": "2026-11-29T18:05:26-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-01T18:06:44-05:00"
+    }
   },
   {
     "id": "2026-11-28",
@@ -348,7 +440,8 @@
     ],
     "published_at": "2026-11-27T18:05:25-05:00",
     "pin_dates": {
-      "2": "2026-11-29T18:05:40-05:00"
+      "2": "2026-11-29T18:05:40-05:00",
+      "3": "2026-12-01T18:06:44-05:00"
     }
   },
   {
