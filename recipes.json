@@ -1,5 +1,87 @@
 [
   {
+    "id": "2026-12-02",
+    "date": "2026-12-02",
+    "dish": "Fast-Food-Style Crispy Bean & Cheese Burritos (Takeout Copycat)",
+    "format": "Takeout Copycat",
+    "theme": "Taco Week",
+    "hook": "CRISPY BEAN & CHEESE BURRITOS",
+    "cost": "$4.92",
+    "servings": 2,
+    "minutes": 20,
+    "caption": "One can of pinto beans, four tortillas and a little cheese became crispy bean & cheese burritos, $2.46 a serving.\nFour takeout-style burritos for $4.92 total in 20 minutes. Seared seam-side down so the cheese glues them shut.\nIngredients: 1 tsp canola oil, 1/4 small onion (50 g), 1 1/2 tsp chili powder, 3/4 tsp cumin, 1/4 tsp garlic powder, 1/4 tsp salt, 1 can (540 ml) pinto beans, 1/3 cup + 1 tbsp water, 2 tbsp ketchup, 60 g cheddar, 4 large flour tortillas",
+    "hashtags": [
+      "beanburrito",
+      "burritos",
+      "copycatrecipe",
+      "takeoutathome",
+      "cheapmeals",
+      "budgetrecipes",
+      "refriedbeans",
+      "easydinner",
+      "20minutemeals",
+      "vegetarianrecipes"
+    ],
+    "ingredients": [
+      "1 tsp canola oil",
+      "1/4 small onion (about 50 g), finely diced",
+      "1 1/2 tsp chili powder, divided",
+      "3/4 tsp ground cumin, divided",
+      "1/4 tsp garlic powder",
+      "1/4 tsp salt",
+      "1 can (540 ml) pinto beans, drained and rinsed",
+      "1/3 cup + 1 tbsp water, divided",
+      "2 tbsp ketchup",
+      "60 g cheddar, shredded (about 2/3 cup)",
+      "4 large (10-inch) flour tortillas"
+    ],
+    "steps": [
+      "Heat 1 tsp canola oil in a large nonstick skillet over medium heat. Cook the diced onion for 3 minutes until soft. Add 1 tsp chili powder, 1/2 tsp cumin and the garlic powder, then stir for 30 seconds until fragrant.",
+      "Add the drained pinto beans, 1/3 cup water and 1/4 tsp salt. Simmer for 4 minutes, then mash right in the pan with a potato masher or fork until thick and creamy, leaving a few chunks. Scrape the beans into a bowl and wipe out the skillet.",
+      "Make the red sauce: stir together 2 tbsp ketchup, 1 tbsp water, 1/2 tsp chili powder and 1/4 tsp cumin.",
+      "Microwave the tortillas for 20 seconds so they're pliable. On each one, spread a quarter of the beans in a line down the centre, drizzle with a quarter of the red sauce and top with 15 g cheddar. Fold in the sides and roll up tightly.",
+      "Return the dry skillet to medium heat. Cook the burritos seam-side down for 2 minutes, then flip and cook 2 more minutes until golden and crisp and the cheese is melted. A 12-inch skillet holds all four; in a smaller pan, cook two batches.",
+      "Cut in half and serve hot, 2 burritos per person."
+    ],
+    "images": [
+      "recipes/2026-12-02/1.jpg",
+      "recipes/2026-12-02/2.jpg",
+      "recipes/2026-12-02/3.jpg",
+      "recipes/2026-12-02/4.jpg",
+      "recipes/2026-12-02/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/CJQM0uRx2aY",
+    "gear": [
+      {
+        "key": "skillet_nonstick",
+        "name": "Starfrit The Rock nonstick skillet",
+        "url": "https://www.amazon.ca/dp/B0CZBBY6CY?tag=bbcwebsite-20"
+      },
+      {
+        "key": "colander",
+        "name": "Collapsible colanders (2-pack)",
+        "url": "https://www.amazon.ca/dp/B0BPRWLXYF?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "turner",
+        "name": "Cuisinart stainless steel turner",
+        "url": "https://www.amazon.ca/dp/B0CV4XBKKH?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-02T18:04:34-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-01",
     "date": "2026-12-01",
     "dish": "$5 Skillet Al Pastor Tacos (Charred Pork and Pineapple, No Trompo Needed)",
@@ -346,7 +428,8 @@
     ],
     "published_at": "2026-11-28T18:04:14-05:00",
     "pin_dates": {
-      "2": "2026-11-30T21:26:22-05:00"
+      "2": "2026-11-30T21:26:22-05:00",
+      "3": "2026-12-02T18:04:59-05:00"
     }
   },
   {
@@ -619,7 +702,8 @@
     ],
     "published_at": "2026-11-25T18:05:11-05:00",
     "pin_dates": {
-      "2": "2026-11-27T18:05:44-05:00"
+      "2": "2026-11-27T18:05:44-05:00",
+      "3": "2026-12-02T18:04:59-05:00"
     }
   },
   {
