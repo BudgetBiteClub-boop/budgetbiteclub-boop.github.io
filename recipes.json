@@ -1,5 +1,91 @@
 [
   {
+    "id": "2026-12-03",
+    "date": "2026-12-03",
+    "dish": "Copycat Taco Bell Mexican Pizza (Pantry Version)",
+    "format": "Pantry Challenge",
+    "theme": "Taco Week",
+    "hook": "PANTRY MEXICAN PIZZA",
+    "cost": "$4.87",
+    "servings": 2,
+    "minutes": 18,
+    "caption": "Four tortillas, a can of beans and a block of cheddar became a copycat Mexican pizza, $2.44 a serving.\nThe trick: fry the tortillas stiff so they crunch, not sag. $4.87 total, 18 minutes.\n\nIngredients: 2 tbsp vegetable oil, 4 small (6-inch) flour tortillas, 1 can (540 ml) pinto or black beans, 1 tsp chili powder, 1/2 tsp cumin, 1/2 tsp garlic powder, 1/4 tsp salt, 2 tbsp water, 1/4 cup jarred salsa, 80 g cheddar",
+    "hashtags": [
+      "mexicanpizza",
+      "copycatrecipe",
+      "tacobellcopycat",
+      "pantrychallenge",
+      "budgetmeals",
+      "cheapeats",
+      "5dollarmeals",
+      "easydinner",
+      "tortillarecipes",
+      "beanrecipes"
+    ],
+    "ingredients": [
+      "2 tbsp vegetable oil",
+      "4 small (6-inch) flour tortillas",
+      "1 can (540 ml) pinto or black beans, drained and rinsed",
+      "1 tsp chili powder",
+      "1/2 tsp ground cumin",
+      "1/2 tsp garlic powder",
+      "1/4 tsp salt",
+      "2 tbsp water",
+      "1/4 cup (60 ml) jarred salsa",
+      "80 g cheddar, shredded from a block"
+    ],
+    "steps": [
+      "Turn the broiler to high with a rack about 15 cm below the element. Drain and rinse the beans. In a microwave-safe bowl, mash them with the chili powder, cumin, garlic powder, salt and 2 tbsp water. Microwave 2 minutes, stir, then heat 30-60 seconds more until steaming hot.",
+      "Heat the oil in a large skillet over medium-high for about 2 minutes. Prick each tortilla a few times with a fork. Fry one at a time for 45-60 seconds per side, until golden, blistered and stiff. Drain on paper towel.",
+      "On a sheet pan, set down 2 fried tortillas. Spread half the hot beans over each, then top each with a second fried tortilla.",
+      "Spread 2 tbsp salsa over each top tortilla and scatter 40 g cheese on each.",
+      "Broil 2-3 minutes, watching closely, until the cheese is bubbling and spotted brown.",
+      "Rest 1 minute, then cut each pizza into quarters with a sharp knife or pizza cutter and serve right away."
+    ],
+    "images": [
+      "recipes/2026-12-03/1.jpg",
+      "recipes/2026-12-03/2.jpg",
+      "recipes/2026-12-03/3.jpg",
+      "recipes/2026-12-03/4.jpg",
+      "recipes/2026-12-03/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/yetZab9J3jU",
+    "gear": [
+      {
+        "key": "skillet_cast_iron",
+        "name": "Lodge cast iron skillet",
+        "url": "https://www.amazon.ca/dp/B00008GKDG?tag=bbcwebsite-20"
+      },
+      {
+        "key": "colander",
+        "name": "Collapsible colanders (2-pack)",
+        "url": "https://www.amazon.ca/dp/B0BPRWLXYF?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "sheet_pan",
+        "name": "GoodCook 13x9 baking sheet",
+        "url": "https://www.amazon.ca/dp/B0026RHI0U?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-03T18:07:34-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-02",
     "date": "2026-12-02",
     "dish": "Fast-Food-Style Crispy Bean & Cheese Burritos (Takeout Copycat)",
@@ -169,7 +255,9 @@
       }
     ],
     "published_at": "2026-12-01T18:06:31-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-03T18:07:53-05:00"
+    }
   },
   {
     "id": "2026-11-30",
@@ -253,7 +341,9 @@
       }
     ],
     "published_at": "2026-11-30T21:26:19-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-03T18:07:53-05:00"
+    }
   },
   {
     "id": "2026-11-29",
