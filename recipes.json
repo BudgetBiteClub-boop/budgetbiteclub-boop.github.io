@@ -1,5 +1,95 @@
 [
   {
+    "id": "2026-12-04",
+    "date": "2026-12-04",
+    "dish": "Skillet Chicken Thighs with Crispy Potatoes and Garlic Spinach",
+    "format": "Fridge Raid Friday",
+    "theme": "Taco Week",
+    "hook": "CHICKEN & CRISPY POTATOES",
+    "cost": "$4.73",
+    "servings": 2,
+    "minutes": 40,
+    "caption": "Chicken thighs, a potato and half a bag of spinach became skillet chicken with crispy potatoes and garlic spinach, $2.37 a serving.\nThe trick: pat it dry and don't touch it. One skillet, 40 minutes, $4.73 for two plates.\n\nIngredients: 250 g boneless skinless chicken thighs, 1 medium potato, 100 g spinach, 1 tbsp canola oil, 2 tsp butter, 2 cloves garlic, 1 tsp paprika, salt and pepper.",
+    "hashtags": [
+      "fridgeraidfriday",
+      "chickenthighs",
+      "onepanmeal",
+      "skilletdinner",
+      "crispypotatoes",
+      "budgetmeals",
+      "cheapdinner",
+      "castironcooking",
+      "easydinner",
+      "garlicspinach"
+    ],
+    "ingredients": [
+      "250 g (about 3 small thighs) Boneless, skinless chicken thighs",
+      "1 medium (about 250 g) Potato",
+      "100 g Spinach (frozen or fresh)",
+      "1 tbsp Canola oil",
+      "2 tsp (about 10 g) Butter",
+      "2 cloves Garlic",
+      "1 tsp Smoked or sweet paprika",
+      "to taste Salt and black pepper"
+    ],
+    "steps": [
+      "1. Cut the potato into 2 cm cubes. If your spinach is frozen, set it in a bowl to thaw.",
+      "2. Pat the chicken thighs dry with paper towel, then season both sides with the paprika, salt and pepper.",
+      "3. Wash your hands, knife and cutting board with hot soapy water after handling the raw chicken. Mince the garlic.",
+      "4. Heat the oil in a large skillet over medium heat. Add the potatoes, sprinkle with salt, and cover with a lid.",
+      "5. Cook the potatoes for 10 minutes, stirring every few minutes.",
+      "6. Remove the lid and cook 5 more minutes until golden and fork-tender. Move them to a plate.",
+      "7. Add the chicken to the same skillet. Cook 5 to 6 minutes without moving it, until browned underneath.",
+      "8. Flip the chicken and cook another 5 to 6 minutes, until a thermometer in the thickest part reads 74°C (165°F).",
+      "9. Move the chicken to a clean plate to rest. Turn the heat down to low.",
+      "10. Squeeze the water out of the thawed spinach. Melt the butter in the skillet and cook the garlic for 30 seconds.",
+      "11. Add the spinach and stir for 2 to 3 minutes until hot. Tip the potatoes back in and toss everything together.",
+      "12. Slice the chicken and serve it on top of the potatoes and spinach."
+    ],
+    "images": [
+      "recipes/2026-12-04/1.jpg",
+      "recipes/2026-12-04/2.jpg",
+      "recipes/2026-12-04/3.jpg",
+      "recipes/2026-12-04/4.jpg",
+      "recipes/2026-12-04/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/IMlVo1ieNDU",
+    "gear": [
+      {
+        "key": "skillet_cast_iron",
+        "name": "Lodge cast iron skillet",
+        "url": "https://www.amazon.ca/dp/B00008GKDG?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-04T18:06:54-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-03",
     "date": "2026-12-03",
     "dish": "Copycat Taco Bell Mexican Pizza (Pantry Version)",
@@ -165,7 +255,9 @@
       }
     ],
     "published_at": "2026-12-02T18:04:34-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-04T18:07:14-05:00"
+    }
   },
   {
     "id": "2026-12-01",
@@ -431,7 +523,8 @@
     ],
     "published_at": "2026-11-29T18:05:26-05:00",
     "pin_dates": {
-      "2": "2026-12-01T18:06:44-05:00"
+      "2": "2026-12-01T18:06:44-05:00",
+      "3": "2026-12-04T18:07:14-05:00"
     }
   },
   {
