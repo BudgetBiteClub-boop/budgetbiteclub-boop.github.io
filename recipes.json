@@ -1,5 +1,90 @@
 [
   {
+    "id": "2026-12-05",
+    "date": "2026-12-05",
+    "dish": "Microwave-Hack Crispy Potato Tacos (Taqueria-Style Tacos Dorados de Papa)",
+    "format": "Rate This Hack",
+    "theme": "Taco Week",
+    "hook": "MICROWAVE POTATO TACOS",
+    "cost": "$4.58",
+    "servings": 2,
+    "minutes": 20,
+    "caption": "Russet potatoes, corn tortillas and a microwave became crispy potato tacos, $2.29 a serving.\nNo 20-minute boil: the microwave hack gets 8 golden tacos dorados on the table in 20 minutes. Honest score: 8/10.\nIngredients: 2 medium russet potatoes (400 g), 8 small corn tortillas, 60 g cheddar or Monterey Jack, 1/2 cup jarred salsa, 1/2 tsp each garlic powder, cumin and salt, 3 tbsp vegetable oil, 1/4 head iceberg lettuce, 8 toothpicks.",
+    "hashtags": [
+      "potatotacos",
+      "tacosdorados",
+      "crispytacos",
+      "tacosdepapa",
+      "microwavehack",
+      "cookinghack",
+      "budgetmeals",
+      "cheapeats",
+      "tacoweek",
+      "easydinner"
+    ],
+    "ingredients": [
+      "2 medium russet potatoes (about 400 g)",
+      "8 small corn tortillas (6-inch)",
+      "60 g cheddar or Monterey Jack, grated (about 2/3 cup)",
+      "1/2 cup (120 ml) jarred salsa, divided",
+      "1/2 tsp garlic powder",
+      "1/2 tsp ground cumin",
+      "1/2 tsp salt",
+      "3 tbsp vegetable oil",
+      "1/4 head iceberg lettuce, finely shredded",
+      "8 toothpicks"
+    ],
+    "steps": [
+      "THE HACK: Scrub the potatoes, prick each one 6-8 times all over with a fork so steam can escape, and microwave on a plate on HIGH for 7-8 minutes, flipping halfway, until a knife slides into the centre with no resistance. If one is still firm, microwave it 1 more minute.",
+      "Halve the hot potatoes (use a towel, they are steaming) and scoop the flesh into a bowl. You can mash the skins in too for extra texture. Mash with the cheese, 2 tbsp of the salsa, the garlic powder, cumin and salt until mostly smooth, about 1-2 minutes.",
+      "Wrap the tortillas in a damp paper towel and microwave 30-45 seconds until soft and bendy. Spread about 3 tbsp of filling over half of each tortilla, fold it closed and pin the open edge shut with a toothpick.",
+      "Heat the oil in a large (12-inch) skillet over medium-high until it shimmers, about 2 minutes. Fry 4 tacos at a time for 2-3 minutes per side until deep golden and crisp, then drain on a paper towel. Repeat with the remaining 4, adding a splash more oil only if the pan looks dry.",
+      "Pull out every toothpick, open each taco slightly and tuck in shredded lettuce. Serve 4 tacos per person with the remaining salsa for dipping. Rating time: honest 8/10."
+    ],
+    "images": [
+      "recipes/2026-12-05/1.jpg",
+      "recipes/2026-12-05/2.jpg",
+      "recipes/2026-12-05/3.jpg",
+      "recipes/2026-12-05/4.jpg",
+      "recipes/2026-12-05/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/WS_tKfP9Q1M",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "box_grater",
+        "name": "Starfrit 4-sided box grater",
+        "url": "https://www.amazon.ca/dp/B0DQ27NQ6S?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-05T18:12:25-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-04",
     "date": "2026-12-04",
     "dish": "Skillet Chicken Thighs with Crispy Potatoes and Garlic Spinach",
@@ -173,7 +258,9 @@
       }
     ],
     "published_at": "2026-12-03T18:07:34-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-05T18:12:46-05:00"
+    }
   },
   {
     "id": "2026-12-02",
@@ -348,7 +435,8 @@
     ],
     "published_at": "2026-12-01T18:06:31-05:00",
     "pin_dates": {
-      "2": "2026-12-03T18:07:53-05:00"
+      "2": "2026-12-03T18:07:53-05:00",
+      "3": "2026-12-05T18:12:46-05:00"
     }
   },
   {
