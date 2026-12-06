@@ -1,5 +1,86 @@
 [
   {
+    "id": "2026-12-06",
+    "date": "2026-12-06",
+    "dish": "Brunch-Style Chilaquiles Rojos with Runny Eggs (One Pan)",
+    "format": "$5 vs $50",
+    "theme": "Taco Week",
+    "hook": "BRUNCH CHILAQUILES, ONE PAN",
+    "cost": "$4.97",
+    "servings": 2,
+    "minutes": 20,
+    "caption": "Corn tortillas, canned tomatoes and four eggs became brunch-style chilaquiles rojos, $2.49 a serving.\nOne pan, 20 minutes, $4.97 for two. Fry the chips golden and stiff and they stay crunchy under the sauce.\nIngredients: 1/4 cup canola oil, 8 corn tortillas (6-inch), 1/4 onion, 1 garlic clove, 2 tsp chili powder + 1/2 tsp cumin, half a 796 mL can crushed tomatoes, 1/2 cup water, 1/2 tsp salt, 40 g cheddar or Monterey Jack, 4 large eggs",
+    "hashtags": [
+      "chilaquiles",
+      "chilaquilesrojos",
+      "brunchathome",
+      "budgetrecipes",
+      "cheapeats",
+      "onepanmeals",
+      "mexicanfood",
+      "copycatrecipe",
+      "eggsfordinner",
+      "5dollarmeals"
+    ],
+    "ingredients": [
+      "1/4 cup canola oil",
+      "8 corn tortillas (6-inch), each cut into 6 wedges",
+      "1/4 onion (about 60 g), finely diced",
+      "1 garlic clove, minced",
+      "2 tsp chili powder + 1/2 tsp ground cumin",
+      "Half a 796 mL can crushed tomatoes (about 1 1/2 cups)",
+      "1/2 cup water",
+      "1/2 tsp salt",
+      "40 g block cheese (cheddar or Monterey Jack), shredded",
+      "4 large eggs"
+    ],
+    "steps": [
+      "Heat the oil in a 12-inch skillet over medium-high heat for 1 minute while you cut each tortilla into 6 wedges.",
+      "Fry the wedges in 2 batches for 3 minutes per batch, tossing often, until golden and fully crisp. Lift them onto a plate and sprinkle with a pinch of the salt. Pour off all but about 1 tsp of oil.",
+      "Lower the heat to medium. Cook the onion for 2 minutes until soft, then add the garlic, chili powder and cumin and stir for 30 seconds until fragrant.",
+      "Add the crushed tomatoes, the water and the rest of the salt. Simmer for 4 minutes, stirring, until the sauce is slightly thickened and coats a spoon.",
+      "Turn the heat to medium-low. Add the chips and toss for 30 seconds to coat. Scatter the cheese over the top, make 4 wells and crack an egg into each.",
+      "Cover and cook for 4 to 5 minutes, until the egg whites are fully set and opaque but the yolks are still runny. Cook a few minutes longer if you want firm yolks. Serve right away from the pan, two eggs per plate."
+    ],
+    "images": [
+      "recipes/2026-12-06/1.jpg",
+      "recipes/2026-12-06/2.jpg",
+      "recipes/2026-12-06/3.jpg",
+      "recipes/2026-12-06/4.jpg",
+      "recipes/2026-12-06/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/MEw1Ej6RjOE",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-06T18:07:16-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-05",
     "date": "2026-12-05",
     "dish": "Microwave-Hack Crispy Potato Tacos (Taqueria-Style Tacos Dorados de Papa)",
@@ -172,7 +253,9 @@
       }
     ],
     "published_at": "2026-12-04T18:06:54-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-06T18:07:43-05:00"
+    }
   },
   {
     "id": "2026-12-03",
@@ -343,7 +426,8 @@
     ],
     "published_at": "2026-12-02T18:04:34-05:00",
     "pin_dates": {
-      "2": "2026-12-04T18:07:14-05:00"
+      "2": "2026-12-04T18:07:14-05:00",
+      "3": "2026-12-06T18:07:43-05:00"
     }
   },
   {
