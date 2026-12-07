@@ -28,8 +28,8 @@
 (function(){
 var o=document.getElementById('rb-open');if(!o)return;
 var seen=false;try{seen=localStorage.getItem('bbc_opener_seen')==='1';}catch(e){}
-// Only on the first visit, and never in front of a shared recipe.
-if(seen||/[?&]r=/.test(location.search)){o.remove();return;}
+// Only on the first visit, and never in front of a shared recipe or pre-filled ingredients.
+if(seen||/[?&][ri]=/.test(location.search)){o.remove();return;}
 var go=document.getElementById('rb-open-go'),done=false;
 function mark(){try{localStorage.setItem('bbc_opener_seen','1');}catch(e){}}
 function start(){if(done)return;done=true;mark();var f=document.getElementById('f');
@@ -54,6 +54,9 @@ function el(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cl
 function money(x){return '$'+Number(x||0).toFixed(2);}
 function count(){n.textContent=t.value.length+' / 300';}
 t.addEventListener('input',count);count();
+// ?i=chicken, rice, spinach (from the Recipe Builder pins): the ingredients are typed in for the visitor.
+var pre=new URLSearchParams(location.search).get('i');
+if(pre&&!t.value){t.value=pre.slice(0,300);count();setTimeout(function(){f.scrollIntoView({behavior:'smooth',block:'start'});},250);}
 document.querySelectorAll('.rb-try button').forEach(function(b){b.addEventListener('click',function(){
   t.value=b.textContent;count();t.focus();});});
 function show(node){out.innerHTML='';out.appendChild(node);out.scrollIntoView({behavior:'smooth',block:'start'});}
