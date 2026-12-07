@@ -1,5 +1,90 @@
 [
   {
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "dish": "Subway-Style Christmas M&M Cookies (Soft & Chewy, No Chill)",
+    "format": "Mistake Monday",
+    "theme": "Holiday Cookies & Bakes for $5",
+    "hook": "SOFT HOLIDAY M&M COOKIES",
+    "cost": "$4.65",
+    "servings": 12,
+    "minutes": 20,
+    "caption": "Melted butter, brown sugar and holiday M&Ms became soft, chewy Christmas M&M cookies, about 39¢ a cookie.\nThe fix for hard cookies: pull them at 9 minutes while the centers still look raw, and let the hot pan finish them. 12 Subway-style copycat cookies, $4.65, 20 minutes.\nIngredients: 1/2 cup (113 g) melted butter, 1/2 cup (100 g) packed brown sugar, 1/4 cup (50 g) white sugar, 1 large egg, 1 tsp vanilla, 1 1/2 cups (190 g) flour, 1/2 tsp baking soda, 1/4 tsp salt, 1/2 cup (90 g) red and green holiday M&Ms",
+    "hashtags": [
+      "christmascookies",
+      "mmcookies",
+      "subwaycookies",
+      "copycatrecipe",
+      "softcookies",
+      "chewycookies",
+      "holidaybaking",
+      "cookierecipe",
+      "budgetbaking",
+      "bakingtips"
+    ],
+    "ingredients": [
+      "1/2 cup (113 g) butter, melted",
+      "1/2 cup (100 g) packed brown sugar",
+      "1/4 cup (50 g) white sugar",
+      "1 large egg",
+      "1 tsp vanilla extract",
+      "1 1/2 cups (190 g) all-purpose flour, spooned and levelled",
+      "1/2 tsp baking soda",
+      "1/4 tsp salt",
+      "1/2 cup (90 g) red and green holiday M&Ms, divided (about 2/3 in the dough, the rest pressed on top)"
+    ],
+    "steps": [
+      "Turn the oven to 375°F (190°C) with a rack in the middle and line one large baking sheet with parchment. Microwave the butter in a large bowl for 30-45 seconds, just until melted.",
+      "Whisk the brown sugar and white sugar into the warm butter for 1 minute until glossy (this also cools the butter). Whisk in the egg and vanilla until smooth.",
+      "Add the flour, baking soda and salt and stir with a spatula just until no dry streaks remain; the dough should be thick and soft. Fold in about two-thirds of the M&Ms.",
+      "Scoop 12 balls of dough (about 2 1/2 tablespoons each) onto the sheet, 2 inches apart. Press the remaining M&Ms onto the tops so they show after baking.",
+      "Once the oven reaches 375°F, bake 9 minutes. Pull them when the edges are set and lightly golden but the centers look puffy, pale and slightly underdone. Don't wait for the centers to brown; that's the mistake that makes hard cookies.",
+      "Leave the cookies on the hot sheet for 2 minutes to finish setting, then move them to a plate or rack. Eat warm, or store airtight up to 4 days."
+    ],
+    "images": [
+      "recipes/2026-12-07/1.jpg",
+      "recipes/2026-12-07/2.jpg",
+      "recipes/2026-12-07/3.jpg",
+      "recipes/2026-12-07/4.jpg",
+      "recipes/2026-12-07/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/RY-xp5yAYzM",
+    "gear": [
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "whisk",
+        "name": "Stainless steel whisks, 8 and 10 inch",
+        "url": "https://www.amazon.ca/dp/B0DRVSH3JP?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "sheet_pan",
+        "name": "GoodCook 13x9 baking sheet",
+        "url": "https://www.amazon.ca/dp/B0026RHI0U?tag=bbcwebsite-20"
+      },
+      {
+        "key": "turner",
+        "name": "Cuisinart stainless steel turner",
+        "url": "https://www.amazon.ca/dp/B0CV4XBKKH?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-07T18:08:52-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-06",
     "date": "2026-12-06",
     "dish": "Brunch-Style Chilaquiles Rojos with Runny Eggs (One Pan)",
@@ -342,7 +427,8 @@
     ],
     "published_at": "2026-12-03T18:07:34-05:00",
     "pin_dates": {
-      "2": "2026-12-05T18:12:46-05:00"
+      "2": "2026-12-05T18:12:46-05:00",
+      "3": "2026-12-07T18:08:55-05:00"
     }
   },
   {
@@ -606,7 +692,8 @@
     ],
     "published_at": "2026-11-30T21:26:19-05:00",
     "pin_dates": {
-      "2": "2026-12-03T18:07:53-05:00"
+      "2": "2026-12-03T18:07:53-05:00",
+      "3": "2026-12-07T18:08:55-05:00"
     }
   },
   {
