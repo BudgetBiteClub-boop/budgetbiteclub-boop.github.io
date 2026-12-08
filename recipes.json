@@ -1,5 +1,86 @@
 [
   {
+    "id": "2026-12-08",
+    "date": "2026-12-08",
+    "dish": "Dairy-Free Creamy Chicken Pasta (White Bean 'Alfredo')",
+    "format": "$5 vs $50",
+    "theme": "Holiday Cookies & Bakes for $5",
+    "hook": "DAIRY-FREE CHICKEN ALFREDO",
+    "cost": "$4.93",
+    "servings": 2,
+    "minutes": 20,
+    "caption": "Chicken thighs, penne and white beans became dairy-free creamy chicken alfredo, $2.47 a serving.\nNo butter, cream or cheese: hot pasta water + blended beans = the cream. About 35 g protein a plate, 20 minutes.\nIngredients (serves 2): 150 g penne, 200 g boneless skinless chicken thighs, 1/2 can (540 ml) white kidney beans, 2 garlic cloves, 1 tbsp canola oil, 1 tsp Italian seasoning, 1 tsp lemon juice, salt, pepper, ~1 cup pasta water. Check labels if you're very sensitive.",
+    "hashtags": [
+      "dairyfree",
+      "lactosefree",
+      "chickenalfredo",
+      "dairyfreealfredo",
+      "highproteinmeals",
+      "budgetrecipes",
+      "cheapeats",
+      "whitebeanalfredo",
+      "pastarecipe",
+      "mealprepideas"
+    ],
+    "ingredients": [
+      "1 tbsp salt for the pasta water, plus 1/4 tsp for the chicken",
+      "150 g penne (or any short pasta)",
+      "1 tbsp canola oil",
+      "200 g boneless, skinless chicken thighs, cut into 2 cm pieces",
+      "1 tsp Italian seasoning",
+      "1/4 tsp black pepper",
+      "2 garlic cloves, minced",
+      "1/2 can (540 ml can) white kidney beans, drained and rinsed (about 1 cup)",
+      "1 tsp bottled lemon juice",
+      "About 1 cup reserved pasta water"
+    ],
+    "steps": [
+      "Bring 2.5 L water and 1 tbsp salt to a boil over high heat (about 8 minutes). Cook 150 g penne for 10-11 minutes until al dente. Scoop out 1 cup of pasta water before draining.",
+      "While the water heats, toss the chicken pieces with the Italian seasoning, 1/4 tsp salt and the pepper. Heat 1 tbsp oil in a large skillet over medium-high. Add the chicken in a single layer and sear undisturbed for 3 minutes. Flip and cook 3-4 minutes more, until browned and 74°C (165°F) inside.",
+      "Turn the heat down to medium. Add the minced garlic and stir for 30 seconds until fragrant. Don't let it brown.",
+      "Put the drained beans, 1/2 cup hot pasta water and the lemon juice in a blender and blend 30-45 seconds until completely smooth. Vent the lid and cover it with a towel, since the liquid is hot.",
+      "Pour the bean cream into the skillet, scrape up the browned bits and simmer for 1 minute.",
+      "Add the drained pasta and toss over medium heat for 1-2 minutes. Add splashes of pasta water until the sauce turns glossy and clings to every piece. Taste, adjust salt and pepper, and serve right away."
+    ],
+    "images": [
+      "recipes/2026-12-08/1.jpg",
+      "recipes/2026-12-08/2.jpg",
+      "recipes/2026-12-08/3.jpg",
+      "recipes/2026-12-08/4.jpg",
+      "recipes/2026-12-08/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/DnU2UBaQZZY",
+    "gear": [
+      {
+        "key": "stock_pot",
+        "name": "Gotham Steel stock pot with strainer lid",
+        "url": "https://www.amazon.ca/dp/B071L32Q8W?tag=bbcwebsite-20"
+      },
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "colander",
+        "name": "Collapsible colanders (2-pack)",
+        "url": "https://www.amazon.ca/dp/B0BPRWLXYF?tag=bbcwebsite-20"
+      },
+      {
+        "key": "blender",
+        "name": "Ganiza smoothie blender",
+        "url": "https://www.amazon.ca/dp/B0CCD75K8X?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-08T18:11:37-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-07",
     "date": "2026-12-07",
     "dish": "Subway-Style Christmas M&M Cookies (Soft & Chewy, No Chill)",
@@ -168,7 +249,9 @@
       }
     ],
     "published_at": "2026-12-06T18:07:16-05:00",
-    "pin_dates": {},
+    "pin_dates": {
+      "2": "2026-12-08T18:12:01-05:00"
+    },
     "builder_items": [
       "corn tortillas",
       "eggs",
@@ -356,7 +439,8 @@
     ],
     "published_at": "2026-12-04T18:06:54-05:00",
     "pin_dates": {
-      "2": "2026-12-06T18:07:43-05:00"
+      "2": "2026-12-06T18:07:43-05:00",
+      "3": "2026-12-08T18:12:01-05:00"
     },
     "builder_items": [
       "chicken thighs",
