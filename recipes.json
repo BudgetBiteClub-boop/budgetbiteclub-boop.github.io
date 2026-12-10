@@ -1,5 +1,85 @@
 [
   {
+    "id": "2026-12-10",
+    "date": "2026-12-10",
+    "dish": "Pantry Snickerdoodles (No Chill, No Cream of Tartar)",
+    "format": "Pantry Challenge",
+    "theme": "Holiday Cookies & Bakes for $5",
+    "hook": "SOFT NO-CHILL SNICKERDOODLES",
+    "cost": "$2.87",
+    "servings": 12,
+    "minutes": 20,
+    "caption": "Melted butter, sugar and cinnamon became soft no-chill snickerdoodles, about 24¢ a cookie.\nNo cream of tartar, no chilling, 12 cookies in 20 minutes. Pull them while they look underdone!\nIngredients: 1/2 cup (113 g) melted butter, 3/4 cup (150 g) sugar, 1 egg, 1 tsp vanilla, 1 1/2 cups (190 g) flour, 1 tsp baking powder, 1/4 tsp salt, plus 2 tbsp (25 g) sugar + 2 tsp cinnamon for rolling. 375°F for 9-10 min, 2 min rest on the pan.",
+    "hashtags": [
+      "snickerdoodles",
+      "snickerdoodlecookies",
+      "holidaybaking",
+      "christmascookies",
+      "nochillcookies",
+      "budgetbaking",
+      "cheaprecipes",
+      "pantrychallenge",
+      "easycookies",
+      "cookierecipe"
+    ],
+    "ingredients": [
+      "1/2 cup (113 g) butter, melted",
+      "3/4 cup (150 g) white sugar, for the dough",
+      "1 large egg",
+      "1 tsp vanilla extract",
+      "1 1/2 cups (190 g) all-purpose flour",
+      "1 tsp baking powder",
+      "1/4 tsp salt",
+      "2 tbsp (25 g) white sugar, for rolling",
+      "2 tsp ground cinnamon, for rolling"
+    ],
+    "steps": [
+      "Turn the oven on to 375°F (190°C) first and line a large baking sheet with parchment. Melt the butter in a large microwave-safe bowl in 20-second bursts, about 40 seconds total, then let it sit 1 minute so it's warm, not hot.",
+      "Whisk the 150 g sugar into the butter for 30 seconds, then whisk in the egg and vanilla until glossy and smooth, about 30 seconds more.",
+      "Add the flour, baking powder and salt and stir with a spatula just until no dry flour remains. The dough will be soft but scoopable. Let it sit 2 minutes while you mix the 25 g sugar and cinnamon in a small bowl; the flour absorbs butter and the dough firms up.",
+      "Scoop 12 balls, about 2 tablespoons (40 g) each, roll them smooth between your palms, then roll each one in cinnamon sugar until fully coated. Space them 2 inches (5 cm) apart on the sheet.",
+      "Bake one sheet on the middle rack for 9-10 minutes, until the edges are set and the tops have cracked but the centers still look puffy and slightly underdone.",
+      "Let the cookies rest on the hot sheet for 2 minutes so the centers finish setting, then move them to a rack or plate. Snap one open while still warm for the soft center."
+    ],
+    "images": [
+      "recipes/2026-12-10/1.jpg",
+      "recipes/2026-12-10/2.jpg",
+      "recipes/2026-12-10/3.jpg",
+      "recipes/2026-12-10/4.jpg",
+      "recipes/2026-12-10/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/OtER57iePMc",
+    "gear": [
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "whisk",
+        "name": "Stainless steel whisks, 8 and 10 inch",
+        "url": "https://www.amazon.ca/dp/B0DRVSH3JP?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "sheet_pan",
+        "name": "GoodCook 13x9 baking sheet",
+        "url": "https://www.amazon.ca/dp/B0026RHI0U?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-10T18:05:38-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-09",
     "date": "2026-12-09",
     "dish": "Coffee-Shop-Style Chewy Ginger Molasses Cookies",
@@ -258,7 +338,9 @@
       }
     ],
     "published_at": "2026-12-07T18:08:52-05:00",
-    "pin_dates": {},
+    "pin_dates": {
+      "2": "2026-12-10T18:05:42-05:00"
+    },
     "builder_items": [
       "egg",
       "m&ms",
@@ -437,7 +519,8 @@
     ],
     "published_at": "2026-12-05T18:12:25-05:00",
     "pin_dates": {
-      "2": "2026-12-07T18:44:20-05:00"
+      "2": "2026-12-07T18:44:20-05:00",
+      "3": "2026-12-10T18:05:42-05:00"
     },
     "builder_items": [
       "potatoes",
