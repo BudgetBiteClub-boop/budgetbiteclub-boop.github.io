@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-14",
+    "date": "2026-12-14",
+    "dish": "Christmas Rice Krispie Treats (Soft & Gooey, Never Rock-Hard)",
+    "format": "Mistake Monday",
+    "theme": "Cozy Holiday Treats on a Budget",
+    "hook": "CHRISTMAS RICE KRISPIE TREATS",
+    "cost": "$4.70",
+    "servings": 9,
+    "minutes": 20,
+    "caption": "Marshmallows, butter and puffed rice became soft, gooey Christmas Rice Krispie treats, about 52¢ a square.\nThe fix for rock-hard treats: low heat, pull the pot while lumps remain, press gently.\n9 squares for $4.70 in 20 minutes.\n\nIngredients: 3 tbsp (42 g) butter + extra for the pan, 250 g mini marshmallows (50 g set aside), 6 cups (150 g) crisp rice cereal, 1/2 tsp vanilla, pinch of salt, 1 tbsp holiday sprinkles",
+    "hashtags": [
+      "ricekrispietreats",
+      "christmastreats",
+      "nobakedessert",
+      "holidaybaking",
+      "mistakemonday",
+      "cheapeats",
+      "budgetrecipes",
+      "marshmallowtreats",
+      "christmasdessert",
+      "easydessert"
+    ],
+    "ingredients": [
+      "3 tbsp (42 g) butter, plus a little extra for the pan and spatula",
+      "250 g mini marshmallows (about 5 cups), with 50 g (1 cup) set aside",
+      "6 cups (150 g) crisp rice cereal",
+      "1/2 tsp vanilla extract",
+      "1 pinch salt",
+      "1 tbsp red and green holiday sprinkles"
+    ],
+    "steps": [
+      "Lightly butter an 8x8-inch (20 cm) pan and a silicone spatula. Set aside 50 g (1 cup) of the mini marshmallows.",
+      "In a large pot over LOW heat (not medium or high), melt the 3 tbsp butter, about 1 minute.",
+      "Add the remaining 200 g marshmallows and the pinch of salt. Stir constantly on low heat for 3-4 minutes, and take the pot off the heat when the marshmallows are mostly melted but a few small lumps remain. Stir in the vanilla.",
+      "Off the heat, add the 6 cups of cereal and fold gently until coated, about 1 minute. Fold in the reserved 50 g of marshmallows so they stay as gooey pockets.",
+      "Tip the mixture into the pan. Press it GENTLY into an even layer with the buttered spatula: just enough to fill the corners, without packing it down. Scatter the sprinkles over the top and press them in lightly.",
+      "Let it set at room temperature for 10 minutes. Cut into 9 squares with a buttered knife and pull one apart for the gooey stretch."
+    ],
+    "images": [
+      "recipes/2026-12-14/1.jpg",
+      "recipes/2026-12-14/2.jpg",
+      "recipes/2026-12-14/3.jpg",
+      "recipes/2026-12-14/4.jpg",
+      "recipes/2026-12-14/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/9JA04j_wfoc",
+    "gear": [
+      {
+        "key": "stock_pot",
+        "name": "Gotham Steel stock pot with strainer lid",
+        "url": "https://www.amazon.ca/dp/B071L32Q8W?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "baking_dish",
+        "name": "GoodCook 9x13 baking pan with lid",
+        "url": "https://www.amazon.ca/dp/B001GCU2LI?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-14T18:11:15-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-13",
     "date": "2026-12-13",
     "dish": "Copycat Starbucks Cranberry Bliss Bars (Fast Pan Version)",
@@ -162,7 +239,8 @@
     ],
     "published_at": "2026-12-10T18:05:38-05:00",
     "pin_dates": {
-      "2": "2026-12-13T18:07:13-05:00"
+      "2": "2026-12-13T18:07:13-05:00",
+      "3": "2026-12-14T18:11:25-05:00"
     }
   },
   {
@@ -338,7 +416,8 @@
     ],
     "published_at": "2026-12-08T18:11:37-05:00",
     "pin_dates": {
-      "2": "2026-12-14T12:10:39-05:00"
+      "2": "2026-12-14T12:10:39-05:00",
+      "3": "2026-12-14T18:11:25-05:00"
     },
     "builder_items": [
       "chicken thighs",
