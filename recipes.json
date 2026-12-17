@@ -1,5 +1,74 @@
 [
   {
+    "id": "2026-12-17",
+    "date": "2026-12-17",
+    "dish": "Hot Chocolate Lava Mug Cakes (Pantry Version)",
+    "format": "Pantry Challenge",
+    "theme": "Cozy Holiday Treats on a Budget",
+    "hook": "LAVA MUG CAKES",
+    "cost": "$2.13",
+    "servings": 2,
+    "minutes": 10,
+    "caption": "Flour, cocoa and sugar became two molten chocolate lava mug cakes, about $1.07 a cake.\nThe lava is chocolate chips, not raw batter, so the center pours and the cake cooks through.\n10 minutes, two mugs, one microwave.\n\nFlour, sugar, cocoa powder, baking powder, salt, milk, vegetable oil, vanilla, chocolate chips",
+    "hashtags": [
+      "mugcake",
+      "lavacake",
+      "chocolatelavacake",
+      "microwavedessert",
+      "pantrychallenge",
+      "budgetrecipes",
+      "holidaydessert",
+      "easydessert",
+      "chocolatelover",
+      "cheapeats"
+    ],
+    "ingredients": [
+      "1/2 cup (60 g) all-purpose flour",
+      "1/4 cup (about 60 g) white sugar",
+      "4 tbsp (20 g) unsweetened cocoa powder",
+      "1/2 tsp baking powder",
+      "2 pinches salt",
+      "1/2 cup (120 ml) milk",
+      "4 tbsp (60 ml) vegetable oil",
+      "1/2 tsp vanilla extract",
+      "1/4 cup (45 g) chocolate chips"
+    ],
+    "steps": [
+      "In each of two large microwave-safe mugs (at least 350 ml / 12 oz), add 1/4 cup flour, 2 tbsp sugar, 2 tbsp cocoa, 1/4 tsp baking powder and a pinch of salt. Stir with a fork until no cocoa lumps remain, about 30 seconds per mug.",
+      "Add 1/4 cup milk, 2 tbsp oil and 1/4 tsp vanilla to each mug. Stir for about 45 seconds, scraping the bottom edges, until the batter is smooth and glossy.",
+      "Drop 2 tbsp chocolate chips into the center of each mug and push them down with a spoon so the batter closes over them. This is your lava.",
+      "Microwave one mug at a time on full power (1000 W) for 70-80 seconds, until the top is risen, looks dry and springs back when touched. In a weaker microwave (700-800 W), start at 90 seconds and add 10-second bursts. Don't overcook, or the cake turns rubbery.",
+      "Let each mug rest 1 minute; the cake finishes setting and the chips stay molten. Break into the center with a spoon so the melted chocolate pours out, and eat warm."
+    ],
+    "images": [
+      "recipes/2026-12-17/1.jpg",
+      "recipes/2026-12-17/2.jpg",
+      "recipes/2026-12-17/3.jpg",
+      "recipes/2026-12-17/4.jpg",
+      "recipes/2026-12-17/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/LfJKl0vIakw",
+    "gear": [
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-17T18:09:17-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-16",
     "date": "2026-12-16",
     "dish": "Fast-Food-Style Fried Apple Pies (Flour Tortilla Hack)",
@@ -156,7 +225,9 @@
       }
     ],
     "published_at": "2026-12-15T18:06:46-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-17T18:09:30-05:00"
+    }
   },
   {
     "id": "2026-12-14",
@@ -233,7 +304,9 @@
       }
     ],
     "published_at": "2026-12-14T18:11:15-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-17T18:09:30-05:00"
+    }
   },
   {
     "id": "2026-12-13",
