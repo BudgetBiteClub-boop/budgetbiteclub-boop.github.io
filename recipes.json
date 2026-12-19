@@ -1,5 +1,82 @@
 [
   {
+    "id": "2026-12-19",
+    "date": "2026-12-19",
+    "dish": "3-Ingredient Peanut Butter Blossoms (Flourless Christmas Cookie Hack)",
+    "format": "Rate This Hack",
+    "theme": "Cozy Holiday Treats on a Budget",
+    "hook": "PEANUT BUTTER BLOSSOMS",
+    "cost": "$4.36",
+    "servings": 16,
+    "minutes": 20,
+    "caption": "Peanut butter, sugar and one egg became flourless Christmas peanut butter blossoms, about 27¢ a cookie.\nNo flour, 20 minutes, 16 cookies for $4.36. Hack rating: 8/10.\n\nIngredients: 1 cup (258 g) smooth peanut butter, 1 cup (200 g) sugar + 2 tbsp for rolling, 1 large egg, 1/2 tsp vanilla, pinch of salt, 16 milk chocolate kisses.",
+    "hashtags": [
+      "peanutbutterblossoms",
+      "christmascookies",
+      "flourlesscookies",
+      "3ingredientcookies",
+      "holidaybaking",
+      "cheapeats",
+      "budgetbaking",
+      "cookiehack",
+      "ratethishack",
+      "peanutbuttercookies"
+    ],
+    "ingredients": [
+      "1 cup (258 g) smooth regular peanut butter (not the oily natural kind)",
+      "1 cup (200 g) white sugar, plus 2 tbsp (25 g) for rolling",
+      "1 large egg",
+      "1/2 tsp vanilla extract",
+      "1 pinch salt",
+      "16 milk chocolate kisses (about 72 g), unwrapped"
+    ],
+    "steps": [
+      "Heat the oven to 350°F (175°C) and line a baking sheet with parchment. Unwrap the 16 chocolate kisses while the oven heats.",
+      "In one bowl, stir the peanut butter, 1 cup sugar, egg, vanilla and salt for about 1 minute, until smooth, glossy and no streaks of egg remain.",
+      "Scoop level tablespoons of dough (about 16), roll them into balls, roll them in the extra 2 tbsp sugar and space them 2 inches apart on the sheet.",
+      "Bake for 9-10 minutes, until the cookies are puffed with lightly cracked tops and set edges. The centres should still look soft.",
+      "As soon as the tray comes out, press one kiss firmly into the centre of each cookie so the edges crack into the classic blossom rim.",
+      "Let the cookies rest on the sheet for 3 minutes. They are fragile while hot. Then eat them warm with a soft kiss, or cool completely to firm the chocolate. Store airtight for up to 4 days."
+    ],
+    "images": [
+      "recipes/2026-12-19/1.jpg",
+      "recipes/2026-12-19/2.jpg",
+      "recipes/2026-12-19/3.jpg",
+      "recipes/2026-12-19/4.jpg",
+      "recipes/2026-12-19/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/aB7WRS5Wses",
+    "gear": [
+      {
+        "key": "sheet_pan",
+        "name": "GoodCook 13x9 baking sheet",
+        "url": "https://www.amazon.ca/dp/B0026RHI0U?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "silicone_spatula",
+        "name": "Silicone spatula set",
+        "url": "https://www.amazon.ca/dp/B0CGL6H1F7?tag=bbcwebsite-20"
+      },
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-19T18:08:49-05:00",
+    "builder_items": [
+      "peanut butter",
+      "eggs",
+      "milk chocolate"
+    ],
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-18",
     "date": "2026-12-18",
     "dish": "Eggnog French Toast Sticks (Burger King-Style, Fridge Raid Edition)",
@@ -85,7 +162,12 @@
       }
     ],
     "published_at": "2026-12-18T18:09:11-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "white bread",
+      "eggs",
+      "milk"
+    ]
   },
   {
     "id": "2026-12-17",
@@ -154,7 +236,12 @@
       }
     ],
     "published_at": "2026-12-17T18:09:17-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "cocoa powder",
+      "milk",
+      "chocolate chips"
+    ]
   },
   {
     "id": "2026-12-16",
@@ -230,7 +317,14 @@
       }
     ],
     "published_at": "2026-12-16T18:10:43-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-19T18:09:05-05:00"
+    },
+    "builder_items": [
+      "apples",
+      "flour tortillas",
+      "cornstarch"
+    ]
   },
   {
     "id": "2026-12-15",
@@ -314,8 +408,14 @@
     ],
     "published_at": "2026-12-15T18:06:46-05:00",
     "pin_dates": {
-      "2": "2026-12-17T18:09:30-05:00"
-    }
+      "2": "2026-12-17T18:09:30-05:00",
+      "3": "2026-12-19T18:09:05-05:00"
+    },
+    "builder_items": [
+      "eggs",
+      "milk",
+      "chocolate chips"
+    ]
   },
   {
     "id": "2026-12-14",
@@ -394,7 +494,12 @@
     "published_at": "2026-12-14T18:11:15-05:00",
     "pin_dates": {
       "2": "2026-12-17T18:09:30-05:00"
-    }
+    },
+    "builder_items": [
+      "marshmallows",
+      "rice cereal",
+      "sprinkles"
+    ]
   },
   {
     "id": "2026-12-13",
@@ -481,7 +586,12 @@
     "pin_dates": {
       "2": "2026-12-16T18:10:57-05:00",
       "3": "2026-12-18T18:09:22-05:00"
-    }
+    },
+    "builder_items": [
+      "dried cranberries",
+      "white chocolate chips",
+      "orange juice"
+    ]
   },
   {
     "id": "2026-12-10",
@@ -565,7 +675,12 @@
       "2": "2026-12-13T18:07:13-05:00",
       "3": "2026-12-14T18:11:25-05:00",
       "4": "2026-12-16T18:10:57-05:00"
-    }
+    },
+    "builder_items": [
+      "eggs",
+      "vanilla extract",
+      "baking powder"
+    ]
   },
   {
     "id": "2026-12-09",
