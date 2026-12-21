@@ -1,5 +1,84 @@
 [
   {
+    "id": "2026-12-20",
+    "date": "2026-12-20",
+    "dish": "Steakhouse-Style Bananas Foster (No Flambé, 10 Minutes)",
+    "format": "$5 vs $50",
+    "theme": "Cozy Holiday Treats on a Budget",
+    "hook": "BANANAS FOSTER",
+    "cost": "$4.24",
+    "servings": 4,
+    "minutes": 10,
+    "caption": "Bananas Foster in 10 minutes, glossy caramel poured over a melting scoop, about $1.06 a bowl.\nNo flambé, no candy-hard sauce: a splash of cream keeps it silky.\nYou need: butter, brown sugar, cinnamon, salt, 4 bananas, vanilla, whipping cream, vanilla ice cream.",
+    "hashtags": [
+      "bananasfoster",
+      "5vs50",
+      "budgetdessert",
+      "easydessert",
+      "10minutedessert",
+      "caramelbananas",
+      "steakhousecopycat",
+      "copycatrecipe",
+      "dessertrecipe",
+      "cheapeats"
+    ],
+    "ingredients": [
+      "1/4 cup (57 g) butter",
+      "1/2 cup (110 g) packed brown sugar",
+      "1/2 tsp ground cinnamon",
+      "1 pinch salt",
+      "4 medium ripe-but-firm bananas (about 480 g with peel), peeled, halved crosswise then lengthwise",
+      "1 tsp vanilla extract",
+      "2 tbsp (30 ml) 35% whipping cream",
+      "2 cups (500 ml) vanilla ice cream, 4 scoops"
+    ],
+    "steps": [
+      "Peel the bananas. Halve each one crosswise, then halve each piece lengthwise to get 16 pieces. Scoop the ice cream into 4 bowls and put the bowls in the freezer.",
+      "Melt the butter in a large skillet over medium heat. Add the brown sugar, cinnamon and salt, and stir constantly for 2 minutes, until the sugar dissolves and the mixture bubbles into a smooth, glossy caramel.",
+      "Lay the bananas cut-side down in the bubbling caramel. Cook 1.5 to 2 minutes, until the undersides turn golden.",
+      "Gently flip each piece with a spatula and cook another 1.5 to 2 minutes, spooning caramel over the tops. The bananas should be soft and glazed but still holding their shape.",
+      "Take the pan off the heat. Stir in the vanilla and cream. The sauce will hiss and loosen into a silky, pourable caramel.",
+      "Spoon the bananas and hot sauce over the ice cream right away. Serve while the ice cream is melting into the caramel. The sauce is very hot, so let it cool for a moment before tasting."
+    ],
+    "images": [
+      "recipes/2026-12-20/1.jpg",
+      "recipes/2026-12-20/2.jpg",
+      "recipes/2026-12-20/3.jpg",
+      "recipes/2026-12-20/4.jpg",
+      "recipes/2026-12-20/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/RIxZvSmMcYE",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      },
+      {
+        "key": "turner",
+        "name": "Cuisinart stainless steel turner",
+        "url": "https://www.amazon.ca/dp/B0CV4XBKKH?tag=bbcwebsite-20"
+      },
+      {
+        "key": "measuring",
+        "name": "Measuring cups and spoons set",
+        "url": "https://www.amazon.ca/dp/B09SG1M7R2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-20T19:38:33-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-19",
     "date": "2026-12-19",
     "dish": "3-Ingredient Peanut Butter Blossoms (Flourless Christmas Cookie Hack)",
@@ -162,7 +241,9 @@
       }
     ],
     "published_at": "2026-12-18T18:09:11-05:00",
-    "pin_dates": {},
+    "pin_dates": {
+      "2": "2026-12-20T19:38:52-05:00"
+    },
     "builder_items": [
       "white bread",
       "eggs",
@@ -236,7 +317,9 @@
       }
     ],
     "published_at": "2026-12-17T18:09:17-05:00",
-    "pin_dates": {},
+    "pin_dates": {
+      "2": "2026-12-20T19:38:52-05:00"
+    },
     "builder_items": [
       "cocoa powder",
       "milk",
