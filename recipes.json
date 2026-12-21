@@ -1,5 +1,89 @@
 [
   {
+    "id": "2026-12-21",
+    "date": "2026-12-21",
+    "dish": "Brown Sugar Ham-Glazed Pork Chops (Christmas Ham Flavour in 18 Minutes)",
+    "format": "Mistake Monday",
+    "theme": "Cozy Christmas Dinner on a Budget",
+    "hook": "HAM-GLAZED PORK CHOPS",
+    "cost": "$4.63",
+    "servings": 2,
+    "minutes": 18,
+    "caption": "Pork chops, brown sugar and Dijon became sticky Christmas-ham-style glazed chops, about $2.32 a serving.\nThe fix for burnt glaze: dry, hard sear, flip, then glaze only in the last 2 minutes on medium-low. 18 minutes, $4.63 total.\n\n2 boneless pork loin chops (400 g, about 2 cm thick), 1/4 tsp salt + 1/4 tsp pepper, 1 tbsp canola oil, 3 tbsp packed brown sugar, 1 tbsp Dijon, 1/4 cup apple juice, 2 garlic cloves, pinch of cloves + cinnamon, 1 tbsp butter",
+    "hashtags": [
+      "porkchops",
+      "glazedporkchops",
+      "brownsugarglaze",
+      "christmasdinner",
+      "hamglaze",
+      "cheapdinner",
+      "budgetrecipes",
+      "5dollarmeals",
+      "easydinner",
+      "cookingmistakes"
+    ],
+    "ingredients": [
+      "2 boneless pork loin chops, about 2 cm thick (400 g total)",
+      "1/4 tsp salt plus 1/4 tsp black pepper",
+      "1 tbsp canola oil",
+      "3 tbsp packed brown sugar (40 g)",
+      "1 tbsp Dijon mustard",
+      "1/4 cup apple juice (60 ml)",
+      "2 garlic cloves, minced",
+      "1 pinch ground cloves and 1 pinch cinnamon",
+      "1 tbsp butter (14 g)"
+    ],
+    "steps": [
+      "Pat the 2 pork chops very dry with paper towel and season both sides with the salt and pepper. In a cup, stir together the brown sugar, Dijon, apple juice, minced garlic, cloves and cinnamon. Do not put this glaze in the pan yet. (2 min)",
+      "Heat the oil in a 12-inch skillet over medium-high heat for about 2 minutes, until it shimmers. Lay in the chops and sear 4 minutes without moving them, until the underside is deep golden.",
+      "Flip the chops and cook 3 minutes on the second side.",
+      "Turn the heat down to medium-low, add the butter, then pour the glaze around the chops. Simmer 2 minutes, spooning the glaze over the pork constantly, until it bubbles thick and glossy and the thickest part of each chop reads 71°C (160°F) on an instant-read thermometer. If the chops are thicker and not there yet, keep spooning another minute or two on low.",
+      "Move the chops to plates and rest 3 minutes. Stir any juices back into the glaze, then slice and spoon the sticky glaze over the top. Serve hot."
+    ],
+    "images": [
+      "recipes/2026-12-21/1.jpg",
+      "recipes/2026-12-21/2.jpg",
+      "recipes/2026-12-21/3.jpg",
+      "recipes/2026-12-21/4.jpg",
+      "recipes/2026-12-21/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/hmwBSvEO1DA",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "tongs",
+        "name": "Kitchen tongs with silicone tips (2-pack)",
+        "url": "https://www.amazon.ca/dp/B074WB5D79?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-21T18:07:07-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-20",
     "date": "2026-12-20",
     "dish": "Steakhouse-Style Bananas Foster (No Flambé, 10 Minutes)",
@@ -401,7 +485,8 @@
     ],
     "published_at": "2026-12-16T18:10:43-05:00",
     "pin_dates": {
-      "2": "2026-12-19T18:09:05-05:00"
+      "2": "2026-12-19T18:09:05-05:00",
+      "3": "2026-12-21T18:07:14-05:00"
     },
     "builder_items": [
       "apples",
@@ -492,7 +577,8 @@
     "published_at": "2026-12-15T18:06:46-05:00",
     "pin_dates": {
       "2": "2026-12-17T18:09:30-05:00",
-      "3": "2026-12-19T18:09:05-05:00"
+      "3": "2026-12-19T18:09:05-05:00",
+      "4": "2026-12-21T18:07:14-05:00"
     },
     "builder_items": [
       "eggs",
