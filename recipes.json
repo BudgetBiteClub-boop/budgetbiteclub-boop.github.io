@@ -1,5 +1,96 @@
 [
   {
+    "id": "2026-12-22",
+    "date": "2026-12-22",
+    "dish": "Restaurant-Style Jägerschnitzel (Crispy Pork Schnitzel with Mushroom Gravy)",
+    "format": "$5 vs $50",
+    "theme": "Cozy Christmas Dinner on a Budget",
+    "hook": "CRISPY JÄGERSCHNITZEL",
+    "cost": "$4.91",
+    "servings": 2,
+    "minutes": 20,
+    "caption": "Pork chops, breadcrumbs and mushrooms became crispy Jägerschnitzel with mushroom gravy, about $2.46 a plate.\nGravy over half, crunch on the other half. Ours wins on crunch.\n$4.91 for two, 20 minutes, one pan.\n\nIngredients: 240 g boneless pork loin chops (2 thin), 3 tbsp flour, 1 egg, 2 slices white bread (crumbs), 4 tbsp vegetable oil, 1 tbsp butter, 1/2 small onion, 100 g white mushrooms, 1 cup beef broth (1 bouillon cube), salt, pepper, paprika",
+    "hashtags": [
+      "jagerschnitzel",
+      "schnitzel",
+      "porkschnitzel",
+      "germanfood",
+      "mushroomgravy",
+      "budgetcooking",
+      "cheapeats",
+      "christmasdinner",
+      "copycatrecipe",
+      "5vs50"
+    ],
+    "ingredients": [
+      "240 g boneless pork loin chops (2 thin chops)",
+      "3 tbsp all-purpose flour (2 tbsp for dredging, 1 tbsp for gravy)",
+      "1 large egg",
+      "2 slices white bread, blitzed or finely crumbled into crumbs",
+      "4 tbsp (60 ml) vegetable oil",
+      "1 tbsp (14 g) butter",
+      "1/2 small onion (about 75 g), finely chopped",
+      "100 g white mushrooms, sliced",
+      "1 cup (250 ml) beef broth made from 1 bouillon cube",
+      "1/2 tsp salt, 1/4 tsp black pepper and 1/2 tsp paprika"
+    ],
+    "steps": [
+      "Put the pork chops between plastic wrap and pound them to 1/4 inch (6 mm) thick with a pan or rolling pin, about 2 minutes. Season both sides with salt, pepper and half the paprika.",
+      "Set up three plates: 2 tbsp flour, the beaten egg, and the bread crumbs. Dredge each cutlet in flour, dip it in egg and let the excess drip off, then press it into the crumbs. Don't press the crumbs down too hard (3 minutes).",
+      "Heat the oil in a large skillet over medium-high until it shimmers, about 175°C (350°F), roughly 3 minutes. Lay in the cutlets and fry 2 to 3 minutes per side, swirling the pan so oil washes over the top, until deep golden and the pork reaches 71°C (160°F) inside. Move them to a rack or paper towel.",
+      "Carefully pour off all but about 1 tsp of oil, keeping the browned bits. Add the butter, onion and mushrooms and cook over medium-high for 4 minutes until the mushrooms are browned.",
+      "Sprinkle in 1 tbsp flour and the rest of the paprika and stir for 30 seconds. Whisk in the broth, scraping the pan, and simmer 2 to 3 minutes until glossy and thick enough to coat a spoon. Taste and adjust salt.",
+      "Plate the schnitzel and pour the mushroom gravy over half of each cutlet so the other half stays crunchy. Serve right away."
+    ],
+    "images": [
+      "recipes/2026-12-22/1.jpg",
+      "recipes/2026-12-22/2.jpg",
+      "recipes/2026-12-22/3.jpg",
+      "recipes/2026-12-22/4.jpg",
+      "recipes/2026-12-22/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/QzC2E13qkDY",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "whisk",
+        "name": "Stainless steel whisks, 8 and 10 inch",
+        "url": "https://www.amazon.ca/dp/B0DRVSH3JP?tag=bbcwebsite-20"
+      },
+      {
+        "key": "turner",
+        "name": "Cuisinart stainless steel turner",
+        "url": "https://www.amazon.ca/dp/B0CV4XBKKH?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-22T18:09:14-05:00",
+    "builder_items": [
+      "pork chops",
+      "eggs",
+      "mushrooms"
+    ],
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-21",
     "date": "2026-12-21",
     "dish": "Brown Sugar Ham-Glazed Pork Chops (Christmas Ham Flavour in 18 Minutes)",
@@ -81,7 +172,12 @@
       }
     ],
     "published_at": "2026-12-21T18:07:07-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "pork chops",
+      "brown sugar",
+      "apple juice"
+    ]
   },
   {
     "id": "2026-12-20",
@@ -160,7 +256,12 @@
       }
     ],
     "published_at": "2026-12-20T19:38:33-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "bananas",
+      "butter",
+      "vanilla ice cream"
+    ]
   },
   {
     "id": "2026-12-19",
@@ -237,7 +338,9 @@
       "eggs",
       "milk chocolate"
     ],
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-22T18:09:26-05:00"
+    }
   },
   {
     "id": "2026-12-18",
@@ -326,7 +429,8 @@
     ],
     "published_at": "2026-12-18T18:09:11-05:00",
     "pin_dates": {
-      "2": "2026-12-20T19:38:52-05:00"
+      "2": "2026-12-20T19:38:52-05:00",
+      "3": "2026-12-22T18:09:26-05:00"
     },
     "builder_items": [
       "white bread",
