@@ -1,5 +1,91 @@
 [
   {
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "dish": "Diner-Style Deviled Eggs with Bacon Crumbs (No Grey Yolks, No Torn Whites)",
+    "format": "Mistake Monday",
+    "theme": "New Year's Eve Party Bites",
+    "hook": "DINER-STYLE DEVILED EGGS",
+    "cost": "$3.85",
+    "servings": 4,
+    "minutes": 20,
+    "caption": "Eggs, mayo and Dijon became bacon deviled eggs with bright yellow yolks, about $0.96 a serving.\nNo grey ring, no torn whites: start in boiling water, 11 minutes, then ice.\n20 minutes, serves 4, $3.85 total.\nIngredients: 6 large eggs, 2 strips bacon (50 g), 1/4 cup mayonnaise, 1 tsp Dijon, 1 tsp white vinegar, salt and pepper, 1/4 tsp paprika, 1 green onion, ice water.",
+    "hashtags": [
+      "deviledeggs",
+      "mistakemonday",
+      "eggrecipes",
+      "baconrecipes",
+      "budgetrecipes",
+      "partyappetizers",
+      "dinerfood",
+      "hardboiledeggs",
+      "cheapeats",
+      "cookinghacks"
+    ],
+    "ingredients": [
+      "6 large eggs",
+      "2 strips bacon (about 50 g)",
+      "1/4 cup (60 ml) mayonnaise",
+      "1 tsp Dijon mustard",
+      "1 tsp white vinegar",
+      "Pinch of salt and black pepper",
+      "1/4 tsp paprika",
+      "1 green onion, thinly sliced",
+      "Ice and cold water for the ice bath"
+    ],
+    "steps": [
+      "Boil water in a kettle and pour it into a medium pot over high heat so it returns to a full boil in about 2 minutes. Use a spoon to gently lower the 6 cold eggs straight from the fridge into the boiling water, then reduce to a steady simmer and set a timer for 11 minutes.",
+      "While the eggs cook, lay the bacon in a cold skillet and cook over medium heat for 6-8 minutes, turning once, until fully crisp. Drain on paper towel, then crumble finely.",
+      "Fill a bowl with ice and cold water. When the 11 minutes are up, move the eggs straight into the ice bath for 4 minutes to stop the cooking.",
+      "Crack each egg all over on the counter and peel under a trickle of cold water; the shells should slip off in big pieces. Halve lengthwise with a sharp knife and pop the yolks into a bowl.",
+      "Mash the yolks with a fork until no lumps remain, then stir in the mayonnaise, Dijon, vinegar, salt and pepper until smooth and creamy.",
+      "Spoon the filling into a zip-top bag, snip off a corner and pipe a swirl into each white half. Dust with paprika, then top with bacon crumbs and sliced green onion.",
+      "Serve right away or refrigerate up to 2 days; at a party, keep them cold and don't leave them out longer than 2 hours."
+    ],
+    "images": [
+      "recipes/2026-12-28/1.jpg",
+      "recipes/2026-12-28/2.jpg",
+      "recipes/2026-12-28/3.jpg",
+      "recipes/2026-12-28/4.jpg",
+      "recipes/2026-12-28/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/0sR1Sq_v3Z4",
+    "gear": [
+      {
+        "key": "saucepan",
+        "name": "Starfrit The Rock saucepan",
+        "url": "https://www.amazon.ca/dp/B0D1YRBRY4?tag=bbcwebsite-20"
+      },
+      {
+        "key": "skillet_cast_iron",
+        "name": "Lodge cast iron skillet",
+        "url": "https://www.amazon.ca/dp/B00008GKDG?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-28T18:07:22-05:00",
+    "builder_items": [
+      "eggs",
+      "mayonnaise",
+      "bacon"
+    ],
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-27",
     "date": "2026-12-27",
     "dish": "Pub-Style Skillet Shepherd's Pie (Ground Beef Cottage Pie, Microwave-Mash Hack)",
@@ -80,7 +166,12 @@
       }
     ],
     "published_at": "2026-12-27T18:07:30-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "potatoes",
+      "ground beef",
+      "onion"
+    ]
   },
   {
     "id": "2026-12-26",
@@ -169,7 +260,12 @@
       }
     ],
     "published_at": "2026-12-26T18:09:56-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "ground beef",
+      "potatoes",
+      "milk"
+    ]
   },
   {
     "id": "2026-12-25",
@@ -260,7 +356,9 @@
       "carrot",
       "milk"
     ],
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-28T18:07:32-05:00"
+    }
   },
   {
     "id": "2026-12-24",
@@ -350,7 +448,8 @@
     ],
     "published_at": "2026-12-24T18:07:28-05:00",
     "pin_dates": {
-      "2": "2026-12-26T18:10:05-05:00"
+      "2": "2026-12-26T18:10:05-05:00",
+      "3": "2026-12-28T18:07:32-05:00"
     },
     "builder_items": [
       "potatoes",
