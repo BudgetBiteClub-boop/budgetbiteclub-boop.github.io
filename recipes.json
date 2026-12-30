@@ -1,5 +1,92 @@
 [
   {
+    "id": "2026-12-30",
+    "date": "2026-12-30",
+    "dish": "Fast-Food-Style Mini Corn Dog Bites (No Deep Fryer)",
+    "format": "Takeout Copycat",
+    "theme": "New Year's Eve Party Bites",
+    "hook": "NO-FRYER MINI CORN DOGS",
+    "cost": "$4.69",
+    "servings": 4,
+    "minutes": 18,
+    "caption": "Hot dogs, cornmeal and milk became 20 crackly no-fryer mini corn dog bites, $1.17 a serving.\nAn inch of oil in a small pot, 18 minutes start to finish.\nThe trick: pat dry + flour dust so the batter grips.\n\nIngredients: 400 mL vegetable oil, 1/2 cup + 2 tbsp flour (divided), 1/2 cup yellow cornmeal, 1 tbsp sugar, 1 tsp baking powder, 1/4 tsp salt, 1 egg, 1/2 cup milk, 4 wieners (cut into 5 each), 2 tbsp ketchup, 2 tbsp yellow mustard",
+    "hashtags": [
+      "corndogs",
+      "minicorndogs",
+      "corndogbites",
+      "copycatrecipe",
+      "takeoutathome",
+      "partyfood",
+      "newyearseve",
+      "appetizers",
+      "budgetrecipes",
+      "cheapeats"
+    ],
+    "ingredients": [
+      "400 mL (about 1 2/3 cups) vegetable oil, for shallow frying",
+      "1/2 cup + 2 tbsp (80 g) all-purpose flour, divided (2 tbsp for dusting)",
+      "1/2 cup (70 g) yellow cornmeal",
+      "1 tbsp white sugar",
+      "1 tsp baking powder",
+      "1/4 tsp salt",
+      "1 large egg",
+      "1/2 cup (125 mL) milk",
+      "4 wieners (160 g), patted dry and each cut into 5 pieces",
+      "2 tbsp ketchup, for dipping",
+      "2 tbsp yellow mustard, for dipping"
+    ],
+    "steps": [
+      "Pour the oil into a small, heavy saucepan (16-18 cm) so it's about 1 inch (2.5 cm) deep. Heat over medium to 350-365°F (175-185°C), about 6-8 minutes. Use a thermometer, or test that a drop of batter sizzles and rises right away. Never leave hot oil unattended.",
+      "While the oil heats, whisk 1/2 cup flour, the cornmeal, sugar, baking powder and salt in a bowl. Add the egg and milk and stir until just combined. It should be a thick batter that slowly drips off a spoon.",
+      "Pat the wiener pieces very dry with paper towel. Toss them in the remaining 2 tbsp flour until lightly coated, then shake off the excess.",
+      "Working in 3 batches of about 6-7, spear each piece with a fork or toothpick, dunk it in the batter so it's fully coated, let the excess drip off for a second, then gently drop it into the oil.",
+      "Fry 2-3 minutes, turning the bites with a slotted spoon because they float and roll, until deep golden all over. Let the oil come back to 350°F between batches. Wieners are pre-cooked, so this time heats them through to steaming hot (74°C/165°F).",
+      "Drain on a paper-towel-lined plate for 2 minutes. The centres are very hot. Stir the ketchup and mustard into side-by-side dipping puddles and serve right away. Any leftover batter can be dropped in by the teaspoon as bonus cornbread bites."
+    ],
+    "images": [
+      "recipes/2026-12-30/1.jpg",
+      "recipes/2026-12-30/2.jpg",
+      "recipes/2026-12-30/3.jpg",
+      "recipes/2026-12-30/4.jpg",
+      "recipes/2026-12-30/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/bk0DC8zUjLI",
+    "gear": [
+      {
+        "key": "saucepan",
+        "name": "Starfrit The Rock saucepan",
+        "url": "https://www.amazon.ca/dp/B0D1YRBRY4?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      },
+      {
+        "key": "whisk",
+        "name": "Stainless steel whisks, 8 and 10 inch",
+        "url": "https://www.amazon.ca/dp/B0DRVSH3JP?tag=bbcwebsite-20"
+      },
+      {
+        "key": "mixing_bowls",
+        "name": "KitchenAid nesting mixing bowls",
+        "url": "https://www.amazon.ca/dp/B0C3MXN4VD?tag=bbcwebsite-20"
+      },
+      {
+        "key": "spider_strainer",
+        "name": "Spider strainers (2-pack)",
+        "url": "https://www.amazon.ca/dp/B0GPQF7SDY?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-30T18:11:24-05:00",
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-29",
     "date": "2026-12-29",
     "dish": "Sports-Bar Jalapeño Poppers (Cracker-Crunch Topping, No Deep Fryer)",
@@ -166,7 +253,9 @@
       "mayonnaise",
       "bacon"
     ],
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-30T18:11:36-05:00"
+    }
   },
   {
     "id": "2026-12-27",
@@ -346,7 +435,8 @@
     ],
     "published_at": "2026-12-26T18:09:56-05:00",
     "pin_dates": {
-      "2": "2026-12-29T18:09:35-05:00"
+      "2": "2026-12-29T18:09:35-05:00",
+      "3": "2026-12-30T18:11:36-05:00"
     },
     "builder_items": [
       "ground beef",
