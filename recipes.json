@@ -1,5 +1,89 @@
 [
   {
+    "id": "2026-12-31",
+    "date": "2026-12-31",
+    "dish": "Pub-Style Hot Spinach Dip with Butter Toast Points (Pantry Version)",
+    "format": "Pantry Challenge",
+    "theme": "New Year's Eve Party Bites",
+    "hook": "PUB-STYLE SPINACH DIP",
+    "cost": "$4.95",
+    "servings": 4,
+    "minutes": 18,
+    "caption": "Frozen spinach, block cheese and milk became a bubbling pub-style hot spinach dip, $1.24 a serving.\nSqueeze the spinach bone-dry or the dip goes watery. 18 minutes, $4.95 for 4.\nIngredients: 150 g frozen chopped spinach, 6 slices white bread, 3 tbsp butter, 2 cloves garlic, 2 tbsp flour, 1 cup milk, 100 g block mozzarella, 1/4 tsp salt, pepper, pinch of chili flakes",
+    "hashtags": [
+      "spinachdip",
+      "hotspinachdip",
+      "pantrychallenge",
+      "partyfood",
+      "newyearseve",
+      "appetizers",
+      "cheesepull",
+      "budgetrecipes",
+      "cheapeats",
+      "castironcooking"
+    ],
+    "ingredients": [
+      "150 g frozen chopped spinach (half a 300 g box)",
+      "6 slices white bread",
+      "3 tbsp butter (1 tbsp melted for the toast, 2 tbsp for the sauce)",
+      "2 cloves garlic, grated",
+      "2 tbsp all-purpose flour",
+      "1 cup (250 ml) milk",
+      "100 g block mozzarella, grated (70 g for the sauce, 30 g for the top)",
+      "1/4 tsp salt, black pepper and a pinch of chili flakes"
+    ],
+    "steps": [
+      "Set an oven rack about 15 cm below the broiler and turn the broiler to high. Microwave the frozen spinach in a covered bowl on high for 3-4 minutes, stirring once, until fully thawed and steaming. Let it cool 1 minute, then wrap it in a clean kitchen towel and squeeze hard until no more liquid drips out.",
+      "Cut each bread slice into 4 triangles (24 toast points), lay them on a sheet pan and brush the tops with 1 tbsp melted butter. Broil 1-2 minutes per side until golden, watching closely so they don't burn. Set aside.",
+      "In a 20-25 cm oven-safe skillet over medium heat, melt 2 tbsp butter. Add the grated garlic and stir for 30 seconds, then whisk in the flour and cook 1 minute.",
+      "Slowly whisk in the milk a splash at a time so it stays smooth. Simmer 2-3 minutes, whisking, until it's as thick as gravy.",
+      "Stir in 70 g of the mozzarella until melted, then add the squeezed spinach, 1/4 tsp salt, pepper and chili flakes. Simmer 1 minute until the dip holds its shape on a spoon.",
+      "Scatter the remaining 30 g mozzarella on top and broil 2-3 minutes until bubbling with browned spots. Rest 2 minutes (it's very hot), then serve straight from the skillet with the toast points for dunking."
+    ],
+    "images": [
+      "recipes/2026-12-31/1.jpg",
+      "recipes/2026-12-31/2.jpg",
+      "recipes/2026-12-31/3.jpg",
+      "recipes/2026-12-31/4.jpg",
+      "recipes/2026-12-31/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/07USDSSgpPc",
+    "gear": [
+      {
+        "key": "skillet_cast_iron",
+        "name": "Lodge cast iron skillet",
+        "url": "https://www.amazon.ca/dp/B00008GKDG?tag=bbcwebsite-20"
+      },
+      {
+        "key": "sheet_pan",
+        "name": "GoodCook 13x9 baking sheet",
+        "url": "https://www.amazon.ca/dp/B0026RHI0U?tag=bbcwebsite-20"
+      },
+      {
+        "key": "whisk",
+        "name": "Stainless steel whisks, 8 and 10 inch",
+        "url": "https://www.amazon.ca/dp/B0DRVSH3JP?tag=bbcwebsite-20"
+      },
+      {
+        "key": "box_grater",
+        "name": "Starfrit 4-sided box grater",
+        "url": "https://www.amazon.ca/dp/B0DQ27NQ6S?tag=bbcwebsite-20"
+      },
+      {
+        "key": "microplane",
+        "name": "Zester / fine grater",
+        "url": "https://www.amazon.ca/dp/B08VWJQ2M5?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2026-12-31T18:11:13-05:00",
+    "builder_items": [
+      "spinach",
+      "white bread",
+      "mozzarella"
+    ],
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-30",
     "date": "2026-12-30",
     "dish": "Fast-Food-Style Mini Corn Dog Bites (No Deep Fryer)",
@@ -84,7 +168,12 @@
       }
     ],
     "published_at": "2026-12-30T18:11:24-05:00",
-    "pin_dates": {}
+    "pin_dates": {},
+    "builder_items": [
+      "hot dogs",
+      "cornmeal",
+      "egg"
+    ]
   },
   {
     "id": "2026-12-29",
@@ -167,7 +256,14 @@
       }
     ],
     "published_at": "2026-12-29T18:09:25-05:00",
-    "pin_dates": {}
+    "pin_dates": {
+      "2": "2026-12-31T18:11:25-05:00"
+    },
+    "builder_items": [
+      "jalapeños",
+      "cream cheese",
+      "cheddar"
+    ]
   },
   {
     "id": "2026-12-28",
@@ -339,7 +435,8 @@
     ],
     "published_at": "2026-12-27T18:07:30-05:00",
     "pin_dates": {
-      "2": "2026-12-29T18:09:35-05:00"
+      "2": "2026-12-29T18:09:35-05:00",
+      "3": "2026-12-31T18:11:25-05:00"
     },
     "builder_items": [
       "potatoes",
