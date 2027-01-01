@@ -1,5 +1,97 @@
 [
   {
+    "id": "2027-01-01",
+    "date": "2027-01-01",
+    "dish": "Takeout-Style Egg Roll in a Bowl (Fridge Raid Pork and Cabbage, No Wrapper, No Fryer)",
+    "format": "Fridge Raid Friday",
+    "theme": "New Year, New Plate: Resolution Recipes for $5",
+    "hook": "EGG ROLL IN A BOWL",
+    "cost": "$4.78",
+    "servings": 2,
+    "minutes": 15,
+    "caption": "Pork chops, half a cabbage and carrots became egg roll in a bowl, $2.39 a serving.\nNo wrapper, no fryer, 15 minutes, finished with a sriracha-mayo drizzle.\n\nIngredients (serves 2, $4.78 total): 300 g boneless pork loin chops, 1 tbsp canola oil, 2 cloves garlic, 1/2 tsp ground ginger, 400 g green cabbage, 150 g carrots, 2 tbsp soy sauce, 1 tbsp mayonnaise, 1 tsp sriracha, 1 tsp water, salt and pepper.",
+    "hashtags": [
+      "eggrollinabowl",
+      "fridgeraid",
+      "budgetmeals",
+      "cheapdinner",
+      "lowcarbdinner",
+      "newyearnewme",
+      "porkrecipes",
+      "cabbagerecipes",
+      "takeoutcopycat",
+      "15minutemeals"
+    ],
+    "ingredients": [
+      "300 g boneless pork loin chops",
+      "1 tbsp canola oil",
+      "2 cloves garlic, minced",
+      "1/2 tsp ground ginger",
+      "400 g green cabbage (about half a small head), thinly shredded",
+      "150 g carrots (about 2 medium), grated",
+      "2 tbsp soy sauce",
+      "1 tbsp mayonnaise",
+      "1 tsp sriracha",
+      "1 tsp water",
+      "Pinch of salt and pepper"
+    ],
+    "steps": [
+      "Prep (5 min): slice the pork chops into thin strips, then chop them into roughly 1 cm bits. Thinly shred the cabbage, grate the carrots and mince the garlic. Wash your hands and the board after handling the raw pork.",
+      "Heat the canola oil in a large skillet over medium-high heat for 1 minute, until it shimmers. Spread the pork in one layer, season with a pinch of salt and pepper, and leave it untouched for 2 to 3 minutes until the underside browns.",
+      "Stir-fry the pork for 2 more minutes, until no pink remains and it reaches 71°C (160°F) inside. Add the garlic and ground ginger and stir for 30 seconds, until fragrant.",
+      "Add the cabbage, carrots and soy sauce. Toss over medium-high heat for 4 to 5 minutes, until the cabbage wilts by about half but still has bite and a few browned edges. Taste, and add a splash more soy if you want it saltier.",
+      "While the cabbage cooks, stir the mayonnaise, sriracha and 1 tsp water in a small cup until drizzle-smooth.",
+      "Divide between 2 bowls and drizzle the sriracha mayo over the top. Serve hot."
+    ],
+    "images": [
+      "recipes/2027-01-01/1.jpg",
+      "recipes/2027-01-01/2.jpg",
+      "recipes/2027-01-01/3.jpg",
+      "recipes/2027-01-01/4.jpg",
+      "recipes/2027-01-01/5.jpg"
+    ],
+    "youtube": "https://youtube.com/shorts/0O0VOeXBmmM",
+    "gear": [
+      {
+        "key": "skillet_stainless",
+        "name": "T-fal 12-inch stainless steel skillet",
+        "url": "https://www.amazon.ca/dp/B087VL2PDR?tag=bbcwebsite-20"
+      },
+      {
+        "key": "chef_knife",
+        "name": "Cuisinart 8-inch chef's knife",
+        "url": "https://www.amazon.ca/dp/B0D5ST1BD2?tag=bbcwebsite-20"
+      },
+      {
+        "key": "cutting_board",
+        "name": "Farberware bamboo cutting board",
+        "url": "https://www.amazon.ca/dp/B0002TU482?tag=bbcwebsite-20"
+      },
+      {
+        "key": "box_grater",
+        "name": "Starfrit 4-sided box grater",
+        "url": "https://www.amazon.ca/dp/B0DQ27NQ6S?tag=bbcwebsite-20"
+      },
+      {
+        "key": "wooden_spoon",
+        "name": "Wooden cooking utensil set",
+        "url": "https://www.amazon.ca/dp/B0BYZDBPGL?tag=bbcwebsite-20"
+      },
+      {
+        "key": "thermometer",
+        "name": "Instant-read meat thermometer",
+        "url": "https://www.amazon.ca/dp/B0F6F4W5JW?tag=bbcwebsite-20"
+      }
+    ],
+    "published_at": "2027-01-01T18:10:21-05:00",
+    "builder_items": [
+      "pork",
+      "cabbage",
+      "carrots"
+    ],
+    "pin_dates": {}
+  },
+  {
     "id": "2026-12-31",
     "date": "2026-12-31",
     "dish": "Pub-Style Hot Spinach Dip with Butter Toast Points (Pantry Version)",
@@ -350,7 +442,8 @@
       "bacon"
     ],
     "pin_dates": {
-      "2": "2026-12-30T18:11:36-05:00"
+      "2": "2026-12-30T18:11:36-05:00",
+      "3": "2027-01-01T18:10:33-05:00"
     }
   },
   {
@@ -533,7 +626,8 @@
     "published_at": "2026-12-26T18:09:56-05:00",
     "pin_dates": {
       "2": "2026-12-29T18:09:35-05:00",
-      "3": "2026-12-30T18:11:36-05:00"
+      "3": "2026-12-30T18:11:36-05:00",
+      "4": "2027-01-01T18:10:33-05:00"
     },
     "builder_items": [
       "ground beef",
